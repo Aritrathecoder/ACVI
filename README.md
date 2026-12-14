@@ -21,10 +21,6 @@ https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
 
 https://colab.research.google.com/drive/143tjy1KaJ0RZFnEAnaqQ148ERTZ2KUhX
 
-air quality
-https://archive.ics.uci.edu/dataset/501/beijing
-
-https://colab.research.google.com/drive/1z6iKTRXj1Eau-PnbGmYDwRDkYb3lPOZV
 
 Drug Classification
 https://www.kaggle.com/datasets/prathamtripathi/drug-classification
